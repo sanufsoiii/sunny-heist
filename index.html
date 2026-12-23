@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="https://game-cdn.poki.com/scripts/v2/poki-sdk.js"></script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Sunny Heist: Open World City Game</title>
+    <meta name="description" content="An open world city game by the sea: drive fast cars, take odd jobs, outrun the police, pull off a silly bank heist and ride a roller coaster into space." />
+    <meta name="theme-color" content="#0c0b0d" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Ccircle cx='16' cy='17' r='7.5' fill='%23eab308'/%3E%3Cpath d='M16 3.500v3.500M6.500 7.500 9 10M25.500 7.500 23 10M4 24.500h24M8 28h16' stroke='%23eab308' stroke-width='2.200' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #0c0b0d; overflow: hidden; }
+      #load { position: fixed; inset: 0; z-index: 9; display: flex; align-items: flex-end; overflow: hidden; padding: clamp(20px, 5vw, 64px); color: #ededed; font: 500 15px/1.5 Inter, system-ui, sans-serif }
+      #load::before { content: ''; position: absolute; inset: -30px; background: #23262d url(data:image/webp;base64,UklGRqoBAABXRUJQVlA4IJ4BAACQCwCdASpIACkAPtlUpEyoJKOlszcdUQAbCUAYH7eYmh34eln2Wgz7nV1CxS+8Xgm9zm72gVapvagq7K28HQdIhFB3mvKZY1f9zwl2OX6r/H1H8Ccw4h+JDOWDjk391Lo0JCAYAAD6BMg3638sbNkpYDuGsHVUZybXQP5OuLtSvbO+ZwHLebkmEDMjKITsNrN9Hc6JkU/RHFfzO6376G6aP5NKTMyJYedinm1dV3jlQewHQscusO9GK8ca+tVI04hUodFMRBSngQTtyalel89FI9ZOhfQ86xy1hSs5cun2VY0Y0P62U3hn+6I17WIBK0axha9l0ztTHT8cONJXNP+xtftPsVSb59Up5MJTQleGc0jXgR3hojvZXVlgb4w66QVSnHsm5Vn3E4NgvSqbIsfVLfvbGehCXetczKmH5Z/xryI/tr6MOY5+aMAEOHtYDFBurRhc6MkjNICd5w7f8pwmBSljt7BgOqDckKNjqJKXQn5dW5qv59F1Nd7Z+lzhABeA/PeIoBRDBC+iO2nuHCYNdgSEqmCIouQD+KMAAAA=) center / cover; filter: blur(14px) }
+      #load div { position: relative; width: min(430px, 86vw); box-sizing: border-box; background: rgba(17, 17, 17, .78); border: 1px solid rgba(255, 255, 255, .11); border-radius: 10px; padding: clamp(18px, 2.4vw, 30px) }
+      #load h1 { margin: 0; font-size: clamp(38px, 5vw, 64px); line-height: .95; letter-spacing: -.045em; font-weight: 700 }
+      #load p { margin: 12px 0 0; color: #c9c9ce }
+      #load i { display: block; height: 8px; border-radius: 4px; background: rgba(255, 255, 255, .14); overflow: hidden; margin-top: 22px }
+      #load i i { margin: 0; width: 3%; background: #eab308; transition: width .25s }
+      #view { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-5cdb520b.js"></script>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="load"><div><h1>Sunny Heist</h1><i><i></i></i></div></div>
+  </body>
+</html>
